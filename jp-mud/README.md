@@ -9,6 +9,15 @@ A text-based adventure game for learning Japanese vocabulary, implemented with F
 pip install -r requirements.txt
 ```
 
+2. Set up your OpenAI API key:
+   - Copy the `.env.example` file to `.env` in the `backend-fastapi` directory
+   - Replace `your-api-key-here` with your actual OpenAI API key
+```bash
+cd backend-fastapi
+cp .env.example .env
+# Edit the .env file and add your OpenAI API key
+```
+
 ## Running the Backend
 
 ### Option 1: Using the FastAPI server
