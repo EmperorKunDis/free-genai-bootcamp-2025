@@ -1,0 +1,100 @@
+## World: Hardware Store Theme
+
+### Room 1: Entrance (エントランス/Entoransu)
+A welcome area with a variety of promotional items displayed.
+- Vocabulary:
+  - 入口 (iriguchi) - entrance
+  - ドア (doa) - door
+  - プロモーション商品 (puromooshon shouhin) - promotional items
+  - カート (kaato) - cart
+
+### Room 2: Tools Section (工具コーナー/Kougu Koonaa)
+A section filled with different tools for various purposes.
+- Vocabulary:
+  - ハンマー (hanmaa) - hammer
+  - ドライバー (doraibaa) - screwdriver
+  - メジャー (mejaa) - measuring tape
+  - ペンチ (penci) - pliers
+
+### Room 3: Paint Section (ペンキコーナー/Penki Koonaa)
+A colorful area where different types of paints are displayed.
+- Vocabulary:
+  - ペンキ (penki) - paint
+  - ブラシ (burashi) - brush
+  - 色見本 (iromihon) - color sample
+  - ローラー (rooraa) - roller
+
+### Room 4: Plumbing Section (配管コーナー/Haikan Koonaa)
+An area dedicated to plumbing materials and tools.
+- Vocabulary:
+  - パイプ (paipu) - pipe
+  - フォーセット (foosetto) - faucet
+  - プランジャー (puranja) - plunger
+  - レンチ (renchi) - wrench
+
+### Room 5: Electrical Section (電気コーナー/Denki Koonaa)
+An area displaying various electrical supplies and lighting fixtures.
+- Vocabulary:
+  - 電球 (denkyuu) - bulb
+  - コンセント (konsento) - power outlet
+  - スイッチ (suicchi) - switch
+  - 配線器具 (haisen kigu) - wiring equipment
+
+### Room 6: Checkout Counter (レジカウンター/Reji Kauntaa)
+The final area where customers pay for their items.
+- Vocabulary:
+  - レジ (reji) - cash register
+  - バーコードリーダー (baakoodo riidaa) - barcode reader
+  - お金 (okane) - money
+  - レシート (reshiito) - receipt
+
+### Room Connections:
+- Entrance connects to Tools Section and Paint Section
+- Tools Section connects to Plumbing Section and Checkout Counter
+- Paint Section connects to Electrical Section
+- Plumbing Section connects to Electrical Section and Checkout Counter
+- Electrical Section connects to Checkout Counter
+
+### NPCs and Conversation Vocabulary
+
+1. Tanaka-san - Cashier
+   Location: Checkout Counter
+   Vocabulary:
+   - 購入する (kounyuu suru) - to purchase
+   - 現金 (genkin) - cash
+   - クレジットカード (kurejitto kaado) - credit card
+
+2. Suzuki-san - Paint Section Assistant
+   Location: Paint Section
+   Vocabulary:
+   - 塗る (nuru) - to paint
+   - 乾く (kawaku) - to dry
+   - 混ぜる (mazeru) - to mix
+
+3. Sato-san - Tools Section Assistant
+   Location: Tools Section
+   Vocabulary:
+   - 使う (tsukau) - to use
+   - 研ぐ (tougu) - to sharpen
+   - 測る (hakaru) - to measure
+
+4. Yamada-san - Electrical Section Assistant
+   Location: Electrical Section
+   Vocabulary:
+   - 差す (sasu) - to insert/plug in
+   - 照らす (terasu) - to illuminate
+   - 接続する (setsuzoku suru) - to connect
+
+### Example Interactions:
+1. "ハンマーを使います" (I will use the hammer) at Tools Section
+2. "ペンキを塗ります" (I will paint) at Paint Section
+3. "パイプを測ります" (I will measure the pipe) at Plumbing Section
+4. "電球を差します" (I will insert the bulb) at Electrical Section
+5. "商品を購入します" (I will purchase the items) at Checkout Counter
+6. "カートを押します" (I will push the cart) at Entrance
+
+### NPC Interaction Examples:
+1. "Suzukiさん、これを混ぜる方法を教えてください" (Suzuki-san, please teach me how to mix this) with Suzuki-san
+2. "Satoさん、このハンマーを使う方法を教えてください" (Sato-san, please teach me how to use this hammer) with Sato-san
+3. "Yamadaさん、このスイッチをどうやって接続しますか" (Yamada-san, how do I connect this switch?) with Yamada-san
+4. "Tanakaさん、現金で支払います" (Tanaka-san, I will pay in cash) with Tanaka-san

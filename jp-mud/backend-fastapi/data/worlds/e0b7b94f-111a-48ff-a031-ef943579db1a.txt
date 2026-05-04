@@ -1,0 +1,100 @@
+## World: Cafe Theme
+
+### Room 1: Entrance (エントランス/Entoransu)
+This is where customers are greeted and can wait for a seat.
+- Vocabulary:
+  - ドア (Doa) - Door
+  - 席 (Seki) - Seat
+  - メニュー (Menyū) - Menu
+  - コート掛け (Kōto-kake) - Coat Rack
+
+### Room 2: Counter (カウンター/Kauntā)
+The cafe's orders are taken and prepared here.
+- Vocabulary:
+  - レジスター (Rejisutā) - Cash Register
+  - コーヒーマシン (Kōhī Mashin) - Coffee Machine
+  - カップ (Kappu) - Cup
+  - ティーケトル (Tī Kettoru) - Tea Kettle
+
+### Room 3: Kitchen (キッチン/Kicchin)
+Food items on the menu are prepared here.
+- Vocabulary:
+  - パン (Pan) - Bread
+  - ケーキ (Kēki) - Cake
+  - オーブン (Ōbun) - Oven
+  - 冷蔵庫 (Reizōko) - Refrigerator
+
+### Room 4: Dining Area (ダイニングエリア/Dainingu Eria)
+Customers enjoy their meals and drinks here.
+- Vocabulary:
+  - テーブル (Tēburu) - Table
+  - 椅子 (Isu) - Chair
+  - 窓 (Mado) - Window
+  - 絵 (E) - Painting
+
+### Room 5: Restroom (トイレ/Toire)
+A small, clean restroom for customers.
+- Vocabulary:
+  - トイレットペーパー (Toiretto Peipā) - Toilet Paper
+  - 洗面台 (Senmendai) - Sink
+  - 手拭き (Tenuki) - Hand towel
+  - ミラー (Mirā) - Mirror
+
+### Room 6: Outdoor Seating (アウトドアシーティング/Autodoa Shītingu)
+A lovely outdoor area for customers to enjoy their drinks and food.
+- Vocabulary:
+  - パラソル (Parasoru) - Parasol
+  - ベンチ (Benchi) - Bench
+  - 花 (Hana) - Flower
+  - 鳥 (Tori) - Bird
+
+### Room Connections:
+- Entrance connects to Counter and Dining Area
+- Counter connects to Kitchen
+- Kitchen connects to Dining Area
+- Dining Area connects to Restroom and Outdoor Seating
+- Outdoor Seating is accessible from Dining Area
+
+### NPCs and Conversation Vocabulary
+
+1. Yumi - Waitress
+   Location: Entrance
+   Vocabulary:
+   - お待たせしました (Omataseshimashita) - Sorry for the wait
+   - こちらへどうぞ (Kochira e douzo) - This way, please
+   - 何名様ですか？ (Nanmei sama desuka?) - How many in your party?
+
+2. Hiroshi - Barista
+   Location: Counter
+   Vocabulary:
+   - ドリップコーヒー (Dorippu Kōhī) - Drip coffee
+   - ラテアート (Rate Āto) - Latte Art
+   - お砂糖はいかがですか？(Osatō wa ikaga desu ka?) - Would you like some sugar?
+
+3. Keiko - Chef
+   Location: Kitchen
+   Vocabulary:
+   - フレッシュ (Furesshu) - Fresh
+   - ベーカリー (Bēkarī) - Bakery
+   - パティシエ (Patishie) - Pastry chef
+
+4. Taro - Regular Customer
+   Location: Dining Area
+   Vocabulary:
+   - デザート (Dezāto) - Dessert
+   - おすすめは何ですか？(Osusume wa nan desu ka?) - What do you recommend?
+   - これは美味しいですね！(Kore wa oishii desu ne!) - This is delicious!
+
+### Example Interactions:
+1. "ドアを開けます" (I open the door) at Entrance
+2. "コーヒーマシンを使います" (I use the coffee machine) at Counter
+3. "パンを切ります" (I cut the bread) at Kitchen
+4. "窓を見ます" (I look out the window) at Dining Area
+5. "手を洗います" (I wash my hands) at Restroom
+6. "花を嗅ぎます" (I smell the flowers) at Outdoor Seating
+
+### NPC Interaction Examples:
+1. "Yumiに話します" (I talk to Yumi) at Entrance
+2. "Hiroshiにコーヒーを頼みます" (I order a coffee from Hiroshi) at Counter
+3. "Keikoにケーキを見せてもらいます" (I ask Keiko to show me the cake) at Kitchen
+4. "Taroと一緒に食事をします" (I have a meal with Taro) at Dining Area

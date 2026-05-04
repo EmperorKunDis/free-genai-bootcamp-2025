@@ -1,0 +1,101 @@
+## World: Cafe Theme
+
+### Room 1: Entrance (入り口/Iriguchi)
+This is the front entrance of the cafe, featuring a glass door and a welcoming atmosphere.
+- Vocabulary:
+  - ドア (doa) - Door
+  - メニュー (menyuu) - Menu
+  - テーブル (teeburu) - Table
+  - 椅子 (isu) - Chair
+
+### Room 2: Counter (カウンター/Kauntaa)
+This is where customers place their orders and baristas prepare drinks.
+- Vocabulary:
+  - レジ (reji) - Cash register
+  - コーヒーマシン (koohii mashin) - Coffee machine
+  - マグカップ (magu kappu) - Mug cup
+  - ディスプレイケース (disupurei keesu) - Display case
+
+### Room 3: Seating Area (座席エリア/Zaseki eria)
+A cozy area with tables, chairs, and sofas where customers enjoy their drinks.
+- Vocabulary:
+  - ソファー (sofaa) - Sofa
+  - 雑誌 (zasshi) - Magazine
+  - 窓 (mado) - Window
+  - ランプ (ranpu) - Lamp
+
+### Room 4: Kitchen (キッチン/Kicchin)
+Behind the counter, this is where food items on the menu are prepared.
+- Vocabulary:
+  - 冷蔵庫 (reizouko) - Refrigerator
+  - オーブン (oobun) - Oven
+  - ナイフ (naifu) - Knife
+  - フライパン (furaipan) - Frying pan
+
+### Room 5: Bathroom (トイレ/Toire)
+A clean and well-maintained bathroom for customers.
+- Vocabulary:
+  - 便器 (benki) - Toilet bowl
+  - 手洗い (tearai) - Hand sink
+  - ドライヤー (doraiyaa) - Hand dryer
+  - ミラー (miraa) - Mirror
+
+### Room 6: Patio (パティオ/Patio)
+An outdoor seating area for customers who wish to enjoy their drinks outside.
+- Vocabulary:
+  - パラソル (parasoru) - Parasol
+  - アウトドアテーブル (autodoa teeburu) - Outdoor table
+  - ベンチ (benchi) - Bench
+  - 花 (hana) - Flower
+
+### Room Connections:
+- Entrance connects to Counter and Seating Area
+- Counter connects to Entrance, Seating Area, and Kitchen
+- Seating Area connects to Entrance, Counter, Bathroom, and Patio
+- Kitchen connects to Counter
+- Bathroom connects to Seating Area
+- Patio connects to Seating Area
+
+### NPCs and Conversation Vocabulary
+
+1. Sato-san - Cashier
+   Location: Counter
+   Vocabulary:
+   - 注文 (chuumon) - Order
+   - レシート (reshiito) - Receipt
+   - 割引 (waribiki) - Discount
+
+2. Suzuki-san - Barista
+   Location: Counter
+   Vocabulary:
+   - エスプレッソ (esupuresso) - Espresso
+   - スチームミルク (suchiimu miruku) - Steamed milk
+   - フォーム (foomu) - Foam
+
+3. Tanaka-san - Cook
+   Location: Kitchen
+   Vocabulary:
+   - 焼く (yaku) - To bake
+   - 切る (kiru) - To cut 
+   - 準備する (junbi suru) - To prepare
+
+4. Yamada-san - Waiter
+   Location: Seating Area
+   Vocabulary:
+   - サーブする (saabu suru) - To serve
+   - 片付ける (katazukeru) - To clean up
+   - お待ちください (omachi kudasai) - Please wait
+
+### Example Interactions:
+1. "ドアを開けます" (I open the door) at Entrance
+2. "メニューを見ます" (I look at the menu) at Entrance
+3. "コーヒーマシンを見ます" (I look at the coffee machine) at Counter
+4. "ソファーに座ります" (I sit on the sofa) at Seating Area
+5. "オーブンを見ます" (I look at the oven) at Kitchen
+6. "パラソルの下でコーヒーを飲みます" (I drink coffee under the parasol) at Patio
+
+### NPC Interaction Examples:
+1. "Satoさん、注文をします" (Sato-san, I place an order) with Sato-san
+2. "Suzukiさん、エスプレッソはありますか" (Suzuki-san, do you have espresso?) with Suzuki-san
+3. "Tanakaさん、パンはもう焼きますか" (Tanaka-san, are you already baking the bread?) with Tanaka-san
+4. "Yamadaさん、テーブルを片付けてください" (Yamada-san, please clean the table) with Yamada-san
